@@ -144,7 +144,7 @@ def main():
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(line + "\n")
 
-    with open("tournament.jsonl", "w", encoding="utf-8") as f:
+    with open("/output/tournament.jsonl", "w", encoding="utf-8") as f:
         for m in matches:
             f.write(json.dumps(m) + "\n")
         f.write(json.dumps({
